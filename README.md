@@ -1,6 +1,6 @@
 # Ola 👋🏻
 
-Bot editavel, deixe os creditos pela base! (Para ter acesso as consultas compre seu key com o SP Coringa)
+Bot privado, deixe os creditos pela base! (Para ter acesso as consultas compre seu key com o +5513974220252)
 </div>
 
    ## Consultas que o bot pode realizar.
@@ -9,8 +9,8 @@ Bot editavel, deixe os creditos pela base! (Para ter acesso as consultas compre 
 | :-----------: | :--------------------------------: |
 |       ✅       | Telefone          |
 |       ✅       | Cpf                      |
-|       ✅       | Nome   |
-|       ✅       | inss   |
+|       ✅       | Nome     |
+|       ✅       | inss      |
 |       ✅       | Cep   |
 |       ✅       | Cnpj   |
 |       ✅       | Placa   |
